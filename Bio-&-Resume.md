@@ -13,4 +13,9 @@ A short 100+ word bio about myself.
 ## Experience
 
 ## Skill Set
-
+1. Java
+2. C
+3. C++
+4. C#
+5. Python
+6. ASM
